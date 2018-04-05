@@ -1,6 +1,6 @@
 main page
 
-# Error codes
+# Errors
 ## Error codes
 ### Error codes
 # ффф
