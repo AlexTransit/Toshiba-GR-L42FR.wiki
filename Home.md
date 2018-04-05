@@ -1,7 +1,7 @@
 main page
 
 # Errors
-[[Errors|Errors]]
+[[Ошибки|Errors]]
 ## Error codes
 ### Error codes
 # ффф
